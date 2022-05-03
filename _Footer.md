@@ -1,1 +1,1 @@
-What is the link for the code?[Here is the link](https://discord.com/api/guilds/934760803394027540/widget.json) [The other one is ](-scripts"></iframe>)
+What is the link for the code?[Here is the link](https://discord.com/api/guilds/934760803394027540/widget.json) 
