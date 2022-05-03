@@ -1,1 +1,1 @@
-What is the link for the code?[Here is the link](https://discord.com/api/guilds/934760803394027540/widget.json) and <iframe src="https://discord.com/widget?id=934760803394027540&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+What is the link for the code?[Here is the link](https://discord.com/api/guilds/934760803394027540/widget.json) [The other one is ](-scripts"></iframe>)
